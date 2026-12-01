@@ -63,9 +63,9 @@
 As part of our AI Studio Project for the Break Through Tech AI Program, we were paired with Verizon as our host company. We were tasked with training a classification + NLP model and wrapping an AI agent around it to resolve/escalate customer issues.
 
 Our goals included:
-* Having a model accuracy of at least 70%.
-* Creating a visually appealingly UI for the agent's output. 
-* Adding additional functionality if possible.
+* Achieving a model accuracy of at least 70%.
+* Creating a visually appealing UI for the agent's output. 
+* Including additional functionality if possible.
 
 If successful, our AI agent will help Verizon significantly improve customer satisfaction rates and provide quick, accurate solutions for customer service problems.
 
@@ -111,11 +111,6 @@ Using a stratified 80/20 training and validation split, we trained 3 different c
 
 ---
 
-## 📝 **License**
-This project is licensed under the MIT License.
-
----
-
 ## 📄 **References** 
 * TF-IDF Vectorization: https://www.capitalone.com/tech/machine-learning/scikit-tfidf-implementation/.
 * Naive Bayes: https://www.geeksforgeeks.org/machine-learning/multinomial-naive-bayes/. 
@@ -125,4 +120,4 @@ This project is licensed under the MIT License.
 ---
 
 ## 🙏 **Acknowledgements** 
-We want to thank our Challenger Advisor (@Tsheung) and our AI Studio Coach, Srihari, for their continual support throughout the project. ❤️
+We want to thank our Challenger Advisor (@Tsheung) and our AI Studio Coaches, Srihari and Hrushikesh, for their continual support throughout the project. ❤️
