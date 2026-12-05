@@ -106,7 +106,7 @@ Using a stratified 80/20 training and validation split, we trained 3 different c
 
 ## 🚀 **Next Steps**
 * Improve the UI/UX (prevent users from resizing the prompt text area, moving the run agent button to a better location, etc).
-* Give the model access to Verizon's knowledge base and make it a RAG chatbot, so it can provide helpful solutions to customer inquires.
+* Give the model access to Verizon's knowledge base and make it a RAG chatbot, so it can provide helpful solutions to customer inquiries.
 * Validate the AI agent's behavior with more sample tweets before deploying it into production. 
 
 ---
