@@ -4,7 +4,7 @@
 
 | Name             | GitHub Handle | Main Contributions                                                       |
 |------------------|---------------|--------------------------------------------------------------------------|
-| Favour Aina      | @NifemiF      | Text normalization, model training, metrics comparison                   |
+| Favour N. Aina   | @NifemiF      | Text normalization, NLP model training, metrics comparison               |
 | Dian Tang        | @afkdiann     | AI agent creation, data cleaning, project documentation                  |
 | Alana Taylor     | @alana-tay1or | AI agent validation, data visualization, exploratory data analysis (EDA) |
 
